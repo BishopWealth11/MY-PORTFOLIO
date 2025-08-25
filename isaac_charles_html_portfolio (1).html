@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Isaac Charles – Portfolio</title>
+  <meta name="description" content="Portfolio of Isaac Charles Ezeagbor – IT Professional, Content Writer, Digital Marketer, and Customer Service Specialist." />
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --brand-dark: #0f172a;
+      --brand: #14532d;
+      --brand-accent: #22d3ee;
+      --brand-soft: #bbf7d0;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', system-ui, sans-serif; }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,.07); }
+    .tag { border: 1px solid rgba(255,255,255,.2); }
+
+    @media print {
+      header, nav, button, .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      section { page-break-inside: avoid; margin-bottom: 2rem; }
+      h2, h3 { color: #000 !important; }
+      a { color: #000 !important; text-decoration: none; }
+      canvas { display: none !important; }
+      #cover-page { display: block !important; page-break-after: always; }
+    }
+
+    #cover-page { display: none; }
+
+    /* Smooth slide animation */
+    .collapsible {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease, padding 0.3s ease;
+    }
+    .collapsible.open {
+      max-height: 500px;
+      padding-top: 0.75rem;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-black via-gray-900 to-emerald-950 text-white">
+  <!-- PDF Cover Page -->
+  <section id="cover-page" class="h-screen flex flex-col justify-center items-center text-center">
+    <img src="ME ME PASSPORTt.jpg" alt="Isaac Charles" class="w-40 h-40 rounded-full mb-6 border-4 border-gray-300" />
+    <h1 class="text-5xl font-bold mb-4">Isaac Charles Ezeagbor</h1>
+    <p class="text-xl mb-6">IT Professional • Content Writer • Digital Marketer • Customer Service Specialist</p>
+    <p class="mb-2">📞 0913 289 1786</p>
+    <p class="mb-2">✉️ ezeagbor1ofagbor@outlook.com</p>
+    <p>🌐 LinkedIn: <a href="https://www.linkedin.com/in/isaaccharlesezeagbor" target="_blank" class="text-cyan-300 underline">linkedin.com/in/isaaccharlesezeagbor</a></p>
+  </section>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-opacity-60 bg-gray-900 backdrop-filter backdrop-blur no-print">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#home" class="text-xl font-semibold">Isaac<span class="text-cyan-300">.Charles</span></a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#about" class="hover:text-cyan-300">About</a>
+        <a href="#experience" class="hover:text-cyan-300">Experience</a>
+        <a href="#skills" class="hover:text-cyan-300">Skills</a>
+        <a href="#projects" class="hover:text-cyan-300">Projects</a>
+        <a href="#education" class="hover:text-cyan-300">Education</a>
+        <a href="#certs" class="hover:text-cyan-300">Certifications</a>
+        <a href="#contact" class="hover:text-cyan-300">Contact</a>
+      </nav>
+      <div class="hidden md:flex gap-3">
+        <a href="#contact" class="px-4 py-2 rounded-xl bg-cyan-400 text-gray-900 font-medium">Hire Me</a>
+        <button onclick="downloadPDF()" class="px-4 py-2 rounded-xl bg-white text-gray-900 font-medium">Download PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-6xl font-bold">Isaac Charles <span class="text-cyan-300">Ezeagbor</span></h1>
+        <p class="mt-4 text-lg md:text-xl text-gray-200">IT Professional • Content Writer • Digital Marketer • Customer Service Specialist</p>
+        <p class="mt-6 text-gray-300 max-w-xl">Versatile professional with expertise in managing remote teams, executing growth strategies, and delivering engaging content & reliable IT support.</p>
+        <div class="mt-8 flex gap-3">
+          <a href="#experience" class="px-5 py-3 rounded-xl bg-white text-gray-900 font-semibold">View Experience</a>
+          <a href="#contact" class="px-5 py-3 rounded-xl glass border border-white/10">Let's Connect</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold">About</h2>
+      <p class="mt-6 text-gray-300 max-w-3xl">I develop engaging content, optimize digital marketing campaigns, and provide dependable IT support. I’m passionate about streamlining operations with the right tools and helping teams work smarter—especially in remote environments.</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-16 md:py-24 bg-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold flex items-center gap-2"><i data-lucide="briefcase" class="w-7 h-7 text-cyan-300"></i> Experience</h2>
+      <div class="mt-8 space-y-6">
+        <div>
+          <h3 class="text-xl font-semibold">ICT Director – Dreemz Interior & Exterior Concepts</h3>
+          <p class="text-gray-300">Oversaw IT operations, implemented digital strategies, and strengthened infrastructure to support growth.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Business Development Manager – Optiva Capital Partners, Onitsha Branch</h3>
+          <p class="text-gray-300">Expanded client base, built relationships with SMBs, and contributed directly to quarterly revenue growth.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">IT/Admin & Content Writer – Dand & Jec Ventures</h3>
+          <p class="text-gray-300">Developed engaging content, provided IT support, and trained staff on Zoho and QuickBooks for reporting.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Customer Service / Relationship Management Executive – Island Hospitalities Ltd</h3>
+          <p class="text-gray-300">Handled customer queries, built loyalty, and ensured positive experiences for high-value clients.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">IT Support & Content Writing – Rhino & BI-Tech ICT Consults</h3>
+          <p class="text-gray-300">Provided IT troubleshooting, wrote technical and marketing content, and supported clients’ digital strategies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold flex items-center gap-2"><i data-lucide="wrench" class="w-7 h-7 text-cyan-300"></i> Skills & Tools</h2>
+      <ul class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-3 text-gray-300">
+        <li>IT Support & System Administration</li>
+        <li>Digital Marketing (Social Media, Email, SEO)</li>
+        <li>Content Writing & Copywriting</li>
+        <li>Customer Relationship Management (CRM)</li>
+        <li>Business Development & Sales Strategies</li>
+        <li>Remote Team Management</li>
+        <li>Tools: Zoho, QuickBooks, Microsoft Office Suite, Canva</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects / Case Studies -->
+  <section id="projects" class="py-16 md:py-24 bg-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold">Projects / Case Studies</h2>
+      <div class="mt-8 space-y-8">
+        <div class="border border-gray-700 rounded-xl p-5">
+          <button onclick="toggleCase('case1')" class="w-full text-left flex justify-between items-center">
+            <h3 class="text-2xl font-semibold text-cyan-300">Dand and Jec Ventures – Digital Content & IT Enablement</h3>
+            <i data-lucide="chevron-down" class="w-6 h-6 text-cyan-300"></i>
+          </button>
+          <div id="case1" class="collapsible mt-3 text-gray-300">
+            <p><strong>Problem:</strong> Needed better online visibility and IT systems for remote staff.</p>
+            <p><strong>Action:</strong> Developed engaging content, provided IT support, and trained staff on Zoho & QuickBooks.</p>
+            <p><strong>Result:</strong> Boosted engagement by 20%, reduced IT downtime by 20%, and streamlined reporting efficiency.</p>
+          </div>
+        </div>
+
+        <div class="border border-gray-700 rounded-xl p-5">
+          <button onclick="toggleCase('case2')" class="w-full text-left flex justify-between items-center">
+            <h3 class="text-2xl font-semibold text-cyan-300">Optiva Capital Partners – Business Development & Client Growth</h3>
+            <i data-lucide="chevron-down" class="w-6 h-6 text-cyan-300"></i>
+          </button>
+          <div id="case2" class="collapsible mt-3 text-gray-300">
+            <p><strong>Problem:</strong> Needed to expand client base and improve retention.</p>
+            <p><strong>Action:</strong> Built strong SMB client relationships, streamlined support, and executed digital campaigns.</p>
+            <p><strong>Result:</strong> Increased client base, boosted digital engagement by 25%, and improved customer satisfaction.</p>
+          </div>
+        </div>
+
+        <div class="border border-gray-700 rounded-xl p-5">
+          <button onclick="toggleCase('case3')" class="w-full text-left flex justify-between items-center">
+            <h3 class="text-2xl font-semibold text-cyan-300">Dreemz Interior & Exterior Concepts – IT & Digital Transformation</h3>
+            <i data-lucide="chevron-down" class="w-6 h-6 text-cyan-300"></i>
+          </button>
+          <div id="case3" class="collapsible mt-3 text-gray-300">
+            <p><strong>Problem:</strong> Needed stronger digital presence and stable IT infrastructure.</p>
+            <p><strong>Action:</strong> Oversaw IT operations, introduced cloud collaboration, and executed content campaigns.</p>
+            <p><strong>Result:</strong> Improved internal collaboration, increased client engagement, and secured IT infrastructure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold flex items-center gap-2"><i data-lucide="book" class="w-7 h-7 text-cyan-300"></i> Education</h2>
+      <div class="mt-6 space-y-4 text-gray-300">
+        <p><strong>Bachelor’s Degree</strong> – details from CV</p>
+        <p><strong>MBA (Ongoing)</strong> – National Open University of Nigeria</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certs" class="py-16 md:py-24 bg-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold flex items-center gap-2"><i data-lucide="award" class="w-7 h-7 text-cyan-300"></i> Certifications</h2>
+      <div class="mt-6 space-y-3 text-gray-300">
+        <p>Professional Development in IT, Business & Digital Strategy</p>
+        <p>Additional Certifications (from CV)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold flex items-center gap-2"><i data-lucide="mail" class="w-7 h-7 text-cyan-300"></i> Contact</h2>
+      <p class="mt-6 text-gray-300">📞 0913 289 1786</p>
+      <p class="text-gray-300">✉️ ezeagbor1ofagbor@outlook.com</p>
+      <p class="text-gray-300">🌐 LinkedIn: <a href="https://www.linkedin.com/in/isaaccharlesezeagbor" target="_blank" class="text-cyan-300 underline">linkedin.com/in/isaaccharlesezeagbor</a></p>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-gray-400 text-sm">
+    <div class="max-w-6xl mx-auto px-4">© <span id="y"></span> Isaac Charles Ezeagbor • All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    lucide.createIcons();
+
+    function downloadPDF() { window.print(); }
+
+    function toggleCase(id) {
+      const section = document.getElementById(id);
+      section.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
